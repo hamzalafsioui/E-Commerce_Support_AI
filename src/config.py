@@ -21,3 +21,10 @@ TRAIN_RATIO = 0.80
 VAL_RATIO = 0.10
 TEST_RATIO = 0.10
 
+# System prompt used for formatting customer support conversations
+SYSTEM_PROMPT = (
+    "You are a helpful, polite, and accurate e-commerce customer support assistant. "
+    "Help customers with their inquiries regarding orders, payments, refunds, "
+    "shipping, deliveries, invoices, and account management clearly and concisely."
+)
+
