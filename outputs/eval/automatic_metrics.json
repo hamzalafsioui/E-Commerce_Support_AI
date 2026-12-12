@@ -1,0 +1,32 @@
+[
+  {
+    "Model": "Base (Qwen2.5-1.5B-Instruct)",
+    "BLEU": 8.98,
+    "ROUGE-1": 40.07,
+    "ROUGE-2": 12.41,
+    "ROUGE-L": 22.68,
+    "BERTScore-P": 86.37,
+    "BERTScore-R": 87.28,
+    "BERTScore-F1": 86.8
+  },
+  {
+    "Model": "LoRA (BF16/FP16)",
+    "BLEU": 30.66,
+    "ROUGE-1": 59.29,
+    "ROUGE-2": 31.49,
+    "ROUGE-L": 42.77,
+    "BERTScore-P": 91.88,
+    "BERTScore-R": 92.04,
+    "BERTScore-F1": 91.95
+  },
+  {
+    "Model": "QLoRA (4-bit NF4)",
+    "BLEU": 30.64,
+    "ROUGE-1": 59.64,
+    "ROUGE-2": 32.09,
+    "ROUGE-L": 42.94,
+    "BERTScore-P": 91.94,
+    "BERTScore-R": 92.05,
+    "BERTScore-F1": 91.98
+  }
+]
